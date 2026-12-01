@@ -1,0 +1,11 @@
+services:
+  room:
+    build: .
+    env_file: .env
+    ports:
+      - "3000:3000"
+    volumes:
+      - room-data:/app/data
+    restart: unless-stopped
+volumes:
+  room-data:

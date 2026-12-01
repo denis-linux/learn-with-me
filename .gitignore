@@ -1,0 +1,10 @@
+node_modules
+dist/
+data/
+.env
+public/fonts/
+public/simplepeer.min.js
+.DS_Store
+.env.*
+!.env.example
+tests/.room-*/
